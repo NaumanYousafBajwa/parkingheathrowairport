@@ -1,0 +1,9 @@
+.aff-cta{margin:18px 0 22px}
+.aff-cta .aff-link{display:inline-flex}
+.comparison .aff-cta{margin:0 0 26px}
+.aff-sub{margin-top:10px;font-size:14px;color:var(--muted);max-width:46ch}
+.closing .aff-cta{display:inline-block;margin:0 12px 0 0;vertical-align:top}
+.hp-hero .aff-cta{margin-top:12px}
+.hp-hero .aff-cta .aff-link{width:100%;justify-content:space-between}
+.page-hero .aff-cta{margin-top:22px}
+.hotel-callout{display:none}
